@@ -4,8 +4,8 @@ const os = require('os');
 const path = require('path');
 
 const PORT = process.env.PORT || 8080;
-const VERSION = '1.0';
-const STATUS = 'Production';
+const VERSION = '2.0';
+const STATUS = 'Staging';
 const PUBLIC_DIR = path.join(__dirname, 'public');
 
 const MIME = {

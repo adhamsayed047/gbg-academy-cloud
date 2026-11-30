@@ -5,8 +5,8 @@
   --border: #1e3a66;
   --text: #e6edf7;
   --muted: #8fa6c8;
-  --accent:#0078d4;
-  --accent-soft: rgba(0, 120, 212, 0.16);
+  --accent: #8b5cf6;
+  --accent-soft: rgba(139, 92, 246, 0.18);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -75,3 +75,14 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 28px
   .nav { padding: 14px 5vw; }
   main { padding-top: 36px; }
 }
+
+/* v2.0 additions */
+.whatsnew {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.18), rgba(18, 39, 74, 0.9));
+  border: 1px solid var(--accent);
+  border-radius: 14px; padding: 24px 28px; margin-bottom: 40px;
+}
+.whatsnew h2 { color: var(--accent); margin-bottom: 12px; font-size: 20px; }
+.whatsnew ul { list-style: none; display: grid; gap: 8px; }
+.whatsnew li { color: var(--text); padding-left: 22px; position: relative; font-size: 15px; }
+.whatsnew li::before { content: '✦'; color: var(--accent); position: absolute; left: 0; }
