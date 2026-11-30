@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GBG Academy – Cloud Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="brand"><span class="dot"></span>GBG Academy</div>
+    <span class="badge" id="statusBadge">Production</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Azure App Service Lab</p>
+      <h1>GBG Academy<br><span class="accent">Cloud Project</span></h1>
+      <p class="lead">A static web app deployed on Azure App Service to demonstrate scaling, deployment slots, monitoring and health checks.</p>
+      <div class="version-pill">
+        <span class="label">Release</span>
+        <strong id="version">v1.0</strong>
+        <span class="sep"></span>
+        <span class="label">Status</span>
+        <strong id="status">Production</strong>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card"><h3>Scale Up</h3><p>Change the compute size of the App Service Plan.</p></article>
+      <article class="card"><h3>Scale Out</h3><p>Add more instances behind the built-in load balancer.</p></article>
+      <article class="card"><h3>Autoscale</h3><p>Rules that add or remove instances based on CPU.</p></article>
+      <article class="card"><h3>Deployment Slots</h3><p>Staging and Production with zero-downtime swap.</p></article>
+      <article class="card"><h3>Monitoring</h3><p>Application Insights for requests and performance.</p></article>
+      <article class="card"><h3>Health Check</h3><p>Automatic probing of the <code>/health</code> endpoint.</p></article>
+    </section>
+
+    <section class="panel">
+      <h2>Live Runtime Info</h2>
+      <dl>
+        <div><dt>Version</dt><dd id="infoVersion">…</dd></div>
+        <div><dt>Environment</dt><dd id="infoStatus">…</dd></div>
+        <div><dt>Served by instance</dt><dd id="infoInstance">…</dd></div>
+        <div><dt>Node.js</dt><dd id="infoNode">…</dd></div>
+        <div><dt>Uptime</dt><dd id="infoUptime">…</dd></div>
+        <div><dt>Health</dt><dd id="infoHealth">…</dd></div>
+      </dl>
+      <button id="refreshBtn" class="btn">Refresh</button>
+    </section>
+  </main>
+
+  <footer>GBG Academy · Cloud Project · v1.0</footer>
+  <script src="script.js"></script>
+</body>
+</html>
